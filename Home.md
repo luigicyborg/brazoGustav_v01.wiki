@@ -5,7 +5,7 @@ The program can record a number of positions of each one of axis movement, like 
 For see the arm can found in the next link video:
 
 This version is the first and know that the code is very very simpleton, i will get better, I hope you help me on it.
-
+(Part of this logic code was extract of the next page: yo realmente no me acuerdo el sitio web donde lo lei)
 Saludos
 
 
